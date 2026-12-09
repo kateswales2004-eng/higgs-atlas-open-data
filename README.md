@@ -1,10 +1,8 @@
 Higgs boson reconstruction from ATLAS Open Data
 
-Final year B.Sc. physics project, University of Salford (2026/27). Supervisor: Prof. Ian Morrison (pending confirmation).
-
 Aim
 
-To reconstruct the Higgs boson in the H -> ZZ* -> 4 lepton channel from real ATLAS Open Data, building practical data analysis and programming skills relevant to postgraduate study in particle and nuclear physics.
+To reconstruct the Higgs boson in the H -> ZZ* -> 4 lepton channel from real ATLAS Open Data
 
 Data
 ATLAS 13 TeV Open Data (2016 proton-proton collisions, 10 fb^-1), 4-lepton skim, ROOT format.
